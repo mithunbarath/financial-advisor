@@ -1,9 +1,9 @@
-# 💳 Agentic AI Personal Finance Advisor
+#  Agentic AI Personal Finance Advisor
 **Thoughtscrest Assessment — Part B | Retail Banking Domain**
 
 ---
 
-## 🏗️ Architecture Overview
+##  Architecture Overview
 
 ```mermaid
 graph TD
@@ -15,26 +15,26 @@ graph TD
     classDef client fill:#6b7280,stroke:#374151,stroke-width:2px,color:#fff;
 
     %% Nodes
-    User([🧑 User Query]):::client
+    User([ User Query]):::client
     
     subgraph supervisor_layer["Supervisor Layer"]
-        Planner[🎯 Planner Agent]:::supervisor
+        Planner[ Planner Agent]:::supervisor
     end
     
     subgraph memory_layer["Memory Layer"]
-        Mem[(🧠 Conversation Memory)]:::memory
-        Cache[(♻️ Context Cache)]:::memory
+        Mem[( Conversation Memory)]:::memory
+        Cache[( Context Cache)]:::memory
     end
 
     subgraph worker_layer["Worker Layer"]
-        Spending[📊 Spending Analysis Agent]:::worker
-        Alerting[🚨 Alerting Agent]:::worker
-        Recommend[💬 Recommendation Agent]:::worker
+        Spending[ Spending Analysis Agent]:::worker
+        Alerting[ Alerting Agent]:::worker
+        Recommend[ Recommendation Agent]:::worker
     end
 
     subgraph data_layer["Data Layer"]
-        DB[(🗄️ SQLite Database)]:::database
-        CSV[📄 banking_transactions.csv]:::database
+        DB[( SQLite Database)]:::database
+        CSV[ banking_transactions.csv]:::database
     end
 
     %% Interactions
@@ -63,7 +63,7 @@ graph TD
 
 ---
 
-## 🤖 Agent Details
+##  Agent Details
 
 ### 1. Planner Agent (Orchestrator)
 - **Pattern**: Hierarchical / Supervisor Agent
@@ -71,7 +71,7 @@ graph TD
 - **Memory**: Caches spending analysis to avoid redundant computation
 - **Output**: Aggregated, formatted final response
 
-### 2. Spending Analysis Agent ⭐ (Primary Deep Agent)
+### 2. Spending Analysis Agent  (Primary Deep Agent)
 - **5 Tool/Function calls** demonstrating function-calling pattern:
   1. `categorize_transactions` — Groups by category/month
   2. `calculate_monthly_totals` — Income/expense/net per month
@@ -93,7 +93,7 @@ graph TD
 
 ---
 
-## 🧠 Key AI Engineering Concepts Demonstrated
+##  Key AI Engineering Concepts Demonstrated
 
 | Concept | Implementation |
 |---|---|
@@ -107,7 +107,7 @@ graph TD
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 finance_advisor/
@@ -130,7 +130,7 @@ finance_advisor/
 
 ---
 
-## 🚀 Running the Prototype
+##  Running the Prototype
 
 ```bash
 # 1. Run the interactive CLI session:
@@ -141,7 +141,7 @@ python verify_advisor.py
 ```
 
 For a detailed walkthrough of how this prototype satisfies the assessment's engineering criteria (Multi-agent architecture, Orchestration, ReAct reasoning, Tool calling, and Context memory), please refer to:
-👉 **[PROJECT_EXPLANATION.md](file:///C:/Users/navee/Downloads/Thoughtcrest_1b/finance_advisor_prototype/finance_advisor/PROJECT_EXPLANATION.md)**
+ **[PROJECT_EXPLANATION.md](file:///C:/Users/navee/Downloads/Thoughtcrest_1b/finance_advisor_prototype/finance_advisor/PROJECT_EXPLANATION.md)**
 
 ---
 
