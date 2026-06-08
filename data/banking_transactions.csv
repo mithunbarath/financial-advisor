@@ -1,0 +1,200 @@
+Transaction_ID,Date,Description,Amount,Category,Account_No,Transaction_Type
+TXN0001,2026-01-01,Salary Credit - XDOSO Tech,85000.0,Income,HDFC-XXXX-4521,credit
+TXN0049,2026-01-01,Shell Fuel Station,-132.0,Travel,HDFC-XXXX-4521,debit
+TXN0050,2026-01-01,Flipkart Online Store,-2205.0,Shopping,HDFC-XXXX-4521,debit
+TXN0051,2026-01-02,Zomato Restaurant Delivery,-566.0,Food,HDFC-XXXX-4521,debit
+TXN0052,2026-01-02,Toit Brewery,-426.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0004,2026-01-03,Netflix India Subscription,-649.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0053,2026-01-03,Shell Fuel Station,-448.0,Travel,HDFC-XXXX-4521,debit
+TXN0054,2026-01-03,Toit Brewery,-818.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0055,2026-01-04,Swiggy Food Delivery,-383.0,Food,HDFC-XXXX-4521,debit
+TXN0002,2026-01-05,Monthly Rent Payment,-22000.0,Bills,HDFC-XXXX-4521,debit
+TXN0056,2026-01-07,Flipkart Online Store,-2670.0,Shopping,HDFC-XXXX-4521,debit
+TXN0057,2026-01-09,Namma Metro Bangalore,-157.0,Travel,HDFC-XXXX-4521,debit
+TXN0003,2026-01-10,SIP - HDFC Nifty 50 Index Fund,-10000.0,Investment,HDFC-XXXX-4521,debit
+TXN0058,2026-01-10,Ola Ride,-323.0,Travel,HDFC-XXXX-4521,debit
+TXN0059,2026-01-10,PVR Cinemas,-1505.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0005,2026-01-12,Spotify Premium Family,-179.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0060,2026-01-12,Toit Brewery,-2043.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0061,2026-01-13,Zomato Restaurant Delivery,-490.0,Food,HDFC-XXXX-4521,debit
+TXN0062,2026-01-15,Starbucks Coffee,-475.0,Food,HDFC-XXXX-4521,debit
+TXN0063,2026-01-16,Zomato Restaurant Delivery,-270.0,Food,HDFC-XXXX-4521,debit
+TXN0064,2026-01-16,Amazon Shopping,-1198.0,Shopping,HDFC-XXXX-4521,debit
+TXN0065,2026-01-16,Social Pub Bangalore,-2129.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0066,2026-01-17,Dominos Pizza,-395.0,Food,HDFC-XXXX-4521,debit
+TXN0067,2026-01-17,BookMyShow Movies,-869.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0007,2026-01-18,Electricity Bill - BESCOM,-2011.54,Bills,HDFC-XXXX-4521,debit
+TXN0068,2026-01-19,Dominos Pizza,-280.0,Food,HDFC-XXXX-4521,debit
+TXN0069,2026-01-20,Starbucks Coffee,-590.0,Food,HDFC-XXXX-4521,debit
+TXN0070,2026-01-20,Uber India Cabs,-370.0,Travel,HDFC-XXXX-4521,debit
+TXN0071,2026-01-21,Ola Ride,-326.0,Travel,HDFC-XXXX-4521,debit
+TXN0008,2026-01-22,Jio Mobile Postpaid,-719.0,Bills,HDFC-XXXX-4521,debit
+TXN0072,2026-01-23,Cafe Coffee Day,-322.0,Food,HDFC-XXXX-4521,debit
+TXN0073,2026-01-23,Uber India Cabs,-93.0,Travel,HDFC-XXXX-4521,debit
+TXN0074,2026-01-24,BigBasket Groceries,-4803.0,Shopping,HDFC-XXXX-4521,debit
+TXN0075,2026-01-24,PVR Cinemas,-1267.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0006,2026-01-25,YouTube Premium Family,-189.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0076,2026-01-27,Amazon Shopping,-5119.0,Shopping,HDFC-XXXX-4521,debit
+TXN0077,2026-01-28,Uber India Cabs,-167.0,Travel,HDFC-XXXX-4521,debit
+TXN0078,2026-01-28,Amazon Shopping,-3006.0,Shopping,HDFC-XXXX-4521,debit
+TXN0079,2026-01-29,Dominos Pizza,-309.0,Food,HDFC-XXXX-4521,debit
+TXN0080,2026-01-30,Zomato Restaurant Delivery,-442.0,Food,HDFC-XXXX-4521,debit
+TXN0081,2026-01-30,PVR Cinemas,-1851.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0082,2026-01-31,Dominos Pizza,-573.0,Food,HDFC-XXXX-4521,debit
+TXN0083,2026-01-31,Uber India Cabs,-81.0,Travel,HDFC-XXXX-4521,debit
+TXN0009,2026-02-01,Salary Credit - XDOSO Tech,85000.0,Income,HDFC-XXXX-4521,credit
+TXN0084,2026-02-02,Ola Ride,-88.0,Travel,HDFC-XXXX-4521,debit
+TXN0012,2026-02-03,Netflix India Subscription,-649.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0085,2026-02-03,Uber India Cabs,-97.0,Travel,HDFC-XXXX-4521,debit
+TXN0086,2026-02-04,Dominos Pizza,-446.0,Food,HDFC-XXXX-4521,debit
+TXN0010,2026-02-05,Monthly Rent Payment,-22000.0,Bills,HDFC-XXXX-4521,debit
+TXN0087,2026-02-06,Dominos Pizza,-556.0,Food,HDFC-XXXX-4521,debit
+TXN0088,2026-02-07,Namma Metro Bangalore,-161.0,Travel,HDFC-XXXX-4521,debit
+TXN0089,2026-02-08,Cafe Coffee Day,-229.0,Food,HDFC-XXXX-4521,debit
+TXN0090,2026-02-08,Shell Fuel Station,-614.0,Travel,HDFC-XXXX-4521,debit
+TXN0091,2026-02-09,Starbucks Coffee,-241.0,Food,HDFC-XXXX-4521,debit
+TXN0092,2026-02-09,Amazon Shopping,-5831.0,Shopping,HDFC-XXXX-4521,debit
+TXN0011,2026-02-10,SIP - HDFC Nifty 50 Index Fund,-10000.0,Investment,HDFC-XXXX-4521,debit
+TXN0093,2026-02-11,Swiggy Food Delivery,-414.0,Food,HDFC-XXXX-4521,debit
+TXN0013,2026-02-12,Spotify Premium Family,-179.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0094,2026-02-12,Cafe Coffee Day,-322.0,Food,HDFC-XXXX-4521,debit
+TXN0095,2026-02-12,Myntra Fashion,-4045.0,Shopping,HDFC-XXXX-4521,debit
+TXN0096,2026-02-13,Shell Fuel Station,-736.0,Travel,HDFC-XXXX-4521,debit
+TXN0097,2026-02-14,Zomato Restaurant Delivery,-459.0,Food,HDFC-XXXX-4521,debit
+TXN0098,2026-02-17,Starbucks Coffee,-353.0,Food,HDFC-XXXX-4521,debit
+TXN0099,2026-02-17,Flipkart Online Store,-2466.0,Shopping,HDFC-XXXX-4521,debit
+TXN0015,2026-02-18,Electricity Bill - BESCOM,-1520.01,Bills,HDFC-XXXX-4521,debit
+TXN0100,2026-02-18,Starbucks Coffee,-279.0,Food,HDFC-XXXX-4521,debit
+TXN0101,2026-02-19,Cafe Coffee Day,-458.0,Food,HDFC-XXXX-4521,debit
+TXN0102,2026-02-20,Dominos Pizza,-341.0,Food,HDFC-XXXX-4521,debit
+TXN0103,2026-02-20,Namma Metro Bangalore,-116.0,Travel,HDFC-XXXX-4521,debit
+TXN0104,2026-02-20,PVR Cinemas,-2151.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0105,2026-02-21,Swiggy Food Delivery,-238.0,Food,HDFC-XXXX-4521,debit
+TXN0106,2026-02-21,BookMyShow Movies,-1912.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0016,2026-02-22,Jio Mobile Postpaid,-719.0,Bills,HDFC-XXXX-4521,debit
+TXN0107,2026-02-22,Zomato Restaurant Delivery,-420.0,Food,HDFC-XXXX-4521,debit
+TXN0108,2026-02-22,Namma Metro Bangalore,-236.0,Travel,HDFC-XXXX-4521,debit
+TXN0109,2026-02-24,Starbucks Coffee,-408.0,Food,HDFC-XXXX-4521,debit
+TXN0014,2026-02-25,YouTube Premium Family,-189.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0110,2026-02-25,Zomato Restaurant Delivery,-290.0,Food,HDFC-XXXX-4521,debit
+TXN0111,2026-02-25,Myntra Fashion,-3672.0,Shopping,HDFC-XXXX-4521,debit
+TXN0112,2026-02-27,Swiggy Food Delivery,-440.0,Food,HDFC-XXXX-4521,debit
+TXN0113,2026-02-27,Shell Fuel Station,-458.0,Travel,HDFC-XXXX-4521,debit
+TXN0114,2026-02-28,Swiggy Food Delivery,-537.0,Food,HDFC-XXXX-4521,debit
+TXN0115,2026-02-28,Namma Metro Bangalore,-192.0,Travel,HDFC-XXXX-4521,debit
+TXN0017,2026-03-01,Salary Credit - XDOSO Tech,85000.0,Income,HDFC-XXXX-4521,credit
+TXN0116,2026-03-01,Starbucks Coffee,-404.0,Food,HDFC-XXXX-4521,debit
+TXN0117,2026-03-02,Cafe Coffee Day,-291.0,Food,HDFC-XXXX-4521,debit
+TXN0118,2026-03-02,PVR Cinemas,-1815.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0020,2026-03-03,Netflix India Subscription,-649.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0018,2026-03-05,Monthly Rent Payment,-22000.0,Bills,HDFC-XXXX-4521,debit
+TXN0119,2026-03-05,Starbucks Coffee,-551.0,Food,HDFC-XXXX-4521,debit
+TXN0120,2026-03-06,Swiggy Food Delivery,-540.0,Food,HDFC-XXXX-4521,debit
+TXN0121,2026-03-07,Cafe Coffee Day,-459.0,Food,HDFC-XXXX-4521,debit
+TXN0122,2026-03-08,Zomato Restaurant Delivery,-298.0,Food,HDFC-XXXX-4521,debit
+TXN0019,2026-03-10,SIP - HDFC Nifty 50 Index Fund,-10000.0,Investment,HDFC-XXXX-4521,debit
+TXN0123,2026-03-10,Cafe Coffee Day,-307.0,Food,HDFC-XXXX-4521,debit
+TXN0021,2026-03-12,Spotify Premium Family,-179.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0124,2026-03-13,Starbucks Coffee,-371.0,Food,HDFC-XXXX-4521,debit
+TXN0125,2026-03-13,Ola Ride,-394.0,Travel,HDFC-XXXX-4521,debit
+TXN0126,2026-03-14,Swiggy Food Delivery,-325.0,Food,HDFC-XXXX-4521,debit
+TXN0127,2026-03-15,Starbucks Coffee,-299.0,Food,HDFC-XXXX-4521,debit
+TXN0128,2026-03-16,Swiggy Food Delivery,-584.0,Food,HDFC-XXXX-4521,debit
+TXN0129,2026-03-17,Starbucks Coffee,-437.0,Food,HDFC-XXXX-4521,debit
+TXN0130,2026-03-17,Ola Ride,-112.0,Travel,HDFC-XXXX-4521,debit
+TXN0023,2026-03-18,Electricity Bill - BESCOM,-1720.02,Bills,HDFC-XXXX-4521,debit
+TXN0131,2026-03-21,Cafe Coffee Day,-584.0,Food,HDFC-XXXX-4521,debit
+TXN0024,2026-03-22,Jio Mobile Postpaid,-719.0,Bills,HDFC-XXXX-4521,debit
+TXN0132,2026-03-22,Zomato Restaurant Delivery,-340.0,Food,HDFC-XXXX-4521,debit
+TXN0133,2026-03-23,Flipkart Online Store,-2194.0,Shopping,HDFC-XXXX-4521,debit
+TXN0134,2026-03-24,Zomato Restaurant Delivery,-232.0,Food,HDFC-XXXX-4521,debit
+TXN0022,2026-03-25,YouTube Premium Family,-189.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0135,2026-03-25,Dominos Pizza,-399.0,Food,HDFC-XXXX-4521,debit
+TXN0136,2026-03-26,Toit Brewery,-1623.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0137,2026-03-28,Social Pub Bangalore,-1517.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0138,2026-03-29,Swiggy Food Delivery,-399.0,Food,HDFC-XXXX-4521,debit
+TXN0139,2026-03-30,Dominos Pizza,-265.0,Food,HDFC-XXXX-4521,debit
+TXN0140,2026-03-31,BigBasket Groceries,-1411.0,Shopping,HDFC-XXXX-4521,debit
+TXN0025,2026-04-01,Salary Credit - XDOSO Tech,85000.0,Income,HDFC-XXXX-4521,credit
+TXN0141,2026-04-01,Cafe Coffee Day,-394.0,Food,HDFC-XXXX-4521,debit
+TXN0028,2026-04-03,Netflix India Subscription,-649.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0142,2026-04-03,Toit Brewery,-1318.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0026,2026-04-05,Monthly Rent Payment,-22000.0,Bills,HDFC-XXXX-4521,debit
+TXN0143,2026-04-05,Uber India Cabs,-368.0,Travel,HDFC-XXXX-4521,debit
+TXN0144,2026-04-07,Uber India Cabs,-133.0,Travel,HDFC-XXXX-4521,debit
+TXN0145,2026-04-08,Cafe Coffee Day,-494.0,Food,HDFC-XXXX-4521,debit
+TXN0146,2026-04-09,Ola Ride,-102.0,Travel,HDFC-XXXX-4521,debit
+TXN0027,2026-04-10,SIP - HDFC Nifty 50 Index Fund,-10000.0,Investment,HDFC-XXXX-4521,debit
+TXN0147,2026-04-11,Starbucks Coffee,-419.0,Food,HDFC-XXXX-4521,debit
+TXN0148,2026-04-11,Myntra Fashion,-403.0,Shopping,HDFC-XXXX-4521,debit
+TXN0029,2026-04-12,Spotify Premium Family,-179.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0149,2026-04-12,Namma Metro Bangalore,-375.0,Travel,HDFC-XXXX-4521,debit
+TXN0150,2026-04-13,Zomato Restaurant Delivery,-575.0,Food,HDFC-XXXX-4521,debit
+TXN0151,2026-04-16,Dominos Pizza,-324.0,Food,HDFC-XXXX-4521,debit
+TXN0152,2026-04-17,Dominos Pizza,-366.0,Food,HDFC-XXXX-4521,debit
+TXN0153,2026-04-17,Ola Ride,-231.0,Travel,HDFC-XXXX-4521,debit
+TXN0031,2026-04-18,Electricity Bill - BESCOM,-1678.57,Bills,HDFC-XXXX-4521,debit
+TXN0154,2026-04-18,Social Pub Bangalore,-750.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0155,2026-04-19,Dominos Pizza,-450.0,Food,HDFC-XXXX-4521,debit
+TXN0156,2026-04-20,Myntra Fashion,-2115.0,Shopping,HDFC-XXXX-4521,debit
+TXN0157,2026-04-21,Starbucks Coffee,-388.0,Food,HDFC-XXXX-4521,debit
+TXN0032,2026-04-22,Jio Mobile Postpaid,-719.0,Bills,HDFC-XXXX-4521,debit
+TXN0158,2026-04-23,Swiggy Food Delivery,-569.0,Food,HDFC-XXXX-4521,debit
+TXN0159,2026-04-23,Uber India Cabs,-324.0,Travel,HDFC-XXXX-4521,debit
+TXN0160,2026-04-24,Dominos Pizza,-341.0,Food,HDFC-XXXX-4521,debit
+TXN0030,2026-04-25,YouTube Premium Family,-189.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0161,2026-04-25,Swiggy Food Delivery,-299.0,Food,HDFC-XXXX-4521,debit
+TXN0162,2026-04-26,Uber India Cabs,-77.0,Travel,HDFC-XXXX-4521,debit
+TXN0163,2026-04-27,Dominos Pizza,-252.0,Food,HDFC-XXXX-4521,debit
+TXN0164,2026-04-28,Uber India Cabs,-179.0,Travel,HDFC-XXXX-4521,debit
+TXN0165,2026-04-29,Amazon Shopping,-1542.0,Shopping,HDFC-XXXX-4521,debit
+TXN0033,2026-05-01,Salary Credit - XDOSO Tech,85000.0,Income,HDFC-XXXX-4521,credit
+TXN0166,2026-05-01,PVR Cinemas,-2245.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0036,2026-05-03,Netflix India Subscription,-649.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0167,2026-05-03,Swiggy Food Delivery,-603.0,Food,HDFC-XXXX-4521,debit
+TXN0168,2026-05-04,Ola Ride,-332.0,Travel,HDFC-XXXX-4521,debit
+TXN0169,2026-05-04,Amazon Shopping,-3646.0,Shopping,HDFC-XXXX-4521,debit
+TXN0034,2026-05-05,Monthly Rent Payment,-22000.0,Bills,HDFC-XXXX-4521,debit
+TXN0170,2026-05-08,Starbucks Coffee,-860.0,Food,HDFC-XXXX-4521,debit
+TXN0171,2026-05-09,Zomato Restaurant Delivery,-1029.0,Food,HDFC-XXXX-4521,debit
+TXN0035,2026-05-10,SIP - HDFC Nifty 50 Index Fund,-10000.0,Investment,HDFC-XXXX-4521,debit
+TXN0172,2026-05-10,Dominos Pizza,-1022.0,Food,HDFC-XXXX-4521,debit
+TXN0173,2026-05-11,Uber India Cabs,-271.0,Travel,HDFC-XXXX-4521,debit
+TXN0037,2026-05-12,Spotify Premium Family,-179.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0174,2026-05-12,Zomato Restaurant Delivery,-442.0,Food,HDFC-XXXX-4521,debit
+TXN0175,2026-05-13,Zomato Restaurant Delivery,-1363.0,Food,HDFC-XXXX-4521,debit
+TXN0176,2026-05-15,Dominos Pizza,-1082.0,Food,HDFC-XXXX-4521,debit
+TXN0177,2026-05-15,Uber India Cabs,-132.0,Travel,HDFC-XXXX-4521,debit
+TXN0178,2026-05-16,Dominos Pizza,-475.0,Food,HDFC-XXXX-4521,debit
+TXN0039,2026-05-18,Electricity Bill - BESCOM,-2089.18,Bills,HDFC-XXXX-4521,debit
+TXN0179,2026-05-20,Starbucks Coffee,-668.0,Food,HDFC-XXXX-4521,debit
+TXN0180,2026-05-21,Starbucks Coffee,-890.0,Food,HDFC-XXXX-4521,debit
+TXN0181,2026-05-21,PVR Cinemas,-781.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0040,2026-05-22,Jio Mobile Postpaid,-719.0,Bills,HDFC-XXXX-4521,debit
+TXN0182,2026-05-22,Swiggy Food Delivery,-1345.0,Food,HDFC-XXXX-4521,debit
+TXN0183,2026-05-22,Toit Brewery,-2484.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0184,2026-05-24,Zomato Restaurant Delivery,-1185.0,Food,HDFC-XXXX-4521,debit
+TXN0185,2026-05-24,Ola Ride,-85.0,Travel,HDFC-XXXX-4521,debit
+TXN0038,2026-05-25,YouTube Premium Family,-189.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0186,2026-05-26,Cafe Coffee Day,-1402.0,Food,HDFC-XXXX-4521,debit
+TXN0187,2026-05-31,Uber India Cabs,-114.0,Travel,HDFC-XXXX-4521,debit
+TXN0041,2026-06-01,Salary Credit - XDOSO Tech,85000.0,Income,HDFC-XXXX-4521,credit
+TXN0044,2026-06-03,Netflix India Subscription,-649.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0188,2026-06-03,Dominos Pizza,-942.0,Food,HDFC-XXXX-4521,debit
+TXN0042,2026-06-05,Monthly Rent Payment,-22000.0,Bills,HDFC-XXXX-4521,debit
+TXN0189,2026-06-05,Dominos Pizza,-473.0,Food,HDFC-XXXX-4521,debit
+TXN0190,2026-06-06,Zomato Restaurant Delivery,-585.0,Food,HDFC-XXXX-4521,debit
+TXN0191,2026-06-06,Amazon Shopping,-3934.0,Shopping,HDFC-XXXX-4521,debit
+TXN0192,2026-06-06,Toit Brewery,-518.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0193,2026-06-07,Swiggy Food Delivery,-1000.0,Food,HDFC-XXXX-4521,debit
+TXN0043,2026-06-10,SIP - HDFC Nifty 50 Index Fund,-10000.0,Investment,HDFC-XXXX-4521,debit
+TXN0045,2026-06-12,Spotify Premium Family,-179.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0194,2026-06-12,Swiggy Food Delivery,-1304.0,Food,HDFC-XXXX-4521,debit
+TXN0195,2026-06-12,PVR Cinemas,-1424.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0196,2026-06-13,Cafe Coffee Day,-807.0,Food,HDFC-XXXX-4521,debit
+TXN0197,2026-06-13,PVR Cinemas,-1870.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0198,2026-06-14,Cafe Coffee Day,-444.0,Food,HDFC-XXXX-4521,debit
+TXN0199,2026-06-15,PVR Cinemas,-1572.0,Entertainment,HDFC-XXXX-4521,debit
+TXN0047,2026-06-18,Electricity Bill - BESCOM,-2041.36,Bills,HDFC-XXXX-4521,debit
+TXN0048,2026-06-22,Jio Mobile Postpaid,-719.0,Bills,HDFC-XXXX-4521,debit
+TXN0046,2026-06-25,YouTube Premium Family,-189.0,Entertainment,HDFC-XXXX-4521,debit

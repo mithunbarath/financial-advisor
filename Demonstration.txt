@@ -1,0 +1,194 @@
+C:\Users\navee\Downloads\Thoughtcrest_1b>python main.py
+
+============================================================
+  💳 Personal Finance Advisor — Agentic AI System
+  Retail Banking Domain | Multi-Agent Orchestration
+============================================================
+
+⚙️  Initializing Core Banking Ledger Database...
+Generated 199 mock transactions in CSV format at C:\Users\navee\Downloads\Thoughtcrest_1b\data\banking_transactions.csv
+Initialized SQLite database at C:\Users\navee\Downloads\Thoughtcrest_1b\data\finance.db with 199 records.
+✅ Database successfully initialized with 6 months of transaction history.
+
+🚀 Personal Finance Advisor is ready!
+Customer: Arjun Sharma | Account: HDFC-XXXX-4521
+
+💡 Try asking queries like:
+  - 'Analyze my spending for June'
+  - 'How much did I spend on Food in May?'
+  - 'Do I have any budget warnings or alerts?'
+  - 'Search for Swiggy transactions'
+  - 'What about May?' (test multi-turn context recall)
+  - 'Give me financial advice to improve my savings'
+
+Type 'exit' or 'quit' to end the session.
+------------------------------------------------------------
+
+🧑 You: Do I have any budget warnings or alerts?
+
+🤖 Advisor: Processing query...
+
+🎯 [PlannerAgent] Orchestrating workflow for query: 'Do I have any budget warnings or alerts?'
+  [AlertingAgent] 🚨 Running proactive alert audits for June...
+
+🤖 Advisor:
+🚨 **PROACTIVE FINANCIAL ALERTS**
+
+• 🔴 BUDGET EXCEEDED: Entertainment spending is ₹6,401.00, exceeding your ₹3,000.00 budget by ₹3,401.00.
+
+• 🔴 BUDGET EXCEEDED: Food spending is ₹5,555.00, exceeding your ₹5,000.00 budget by ₹555.00.
+
+• 💳 SUBSCRIPTION ALERT: You have 3 active subscriptions (Netflix, Spotify, YouTube) costing ₹1,017.00/month. Review if all are actively used.
+
+
+
+------------------------------------------------------------
+
+🧑 You: How much did I spend on Food in May?
+
+🤖 Advisor: Processing query...
+
+🎯 [PlannerAgent] Orchestrating workflow for query: 'How much did I spend on Food in May?'
+
+🧠 [SpendingAnalysisAgent] --- Reasoning Log ---
+Thought: Detected target month 'May' (num: 05) in query.
+Thought: I need to analyze spending details for May. I will:
+         1. Calculate monthly summaries to get overall savings rate.
+         2. Categorize transactions to find itemized spending.
+         3. Find the top categories for May.
+         4. Check for budget breaches (overspending).
+         5. Identify recurring subscription costs.
+Action: Call tool 'calculate_monthly_totals'
+Observation: May total income: ₹85,000.00, Expenses: ₹58,281.18, Net: ₹26,718.82 (31.4% savings rate)
+Action: Call tool 'categorize_transactions' for month '05'
+Observation: Categorized 6 spending segments for May.
+Action: Call tool 'find_top_categories' for month '05'
+Observation: Top spend category is Bills at ₹24,808.18.
+Action: Call tool 'detect_overspending' for month '05'
+Observation: Detected 2 budget threshold breaches.
+Action: Call tool 'detect_recurring_payments'
+Observation: Identified 20 active recurring payments/subscriptions.
+Thought: Analysis complete. I have all the database insights needed to format the report.
+🤖 [SpendingAnalysisAgent] Reasoning Finished.
+
+
+🤖 Advisor:
+📊 **SPENDING ANALYSIS REPORT — MAY 2026**
+=============================================
+💰 **Monthly Cash Flow Summary:**
+  • Income:       ₹85,000.00
+  • Expenses:     ₹58,281.18
+  • Net Savings:  ₹26,718.82 (31.4% savings rate)
+
+🏆 **Category Spend Breakdown:**
+  • Bills           ₹24,808.18  ███████████████ (3 txns)
+  • Food            ₹12,366.00  ████████████░░░ (13 txns)
+  • Investment      ₹10,000.00  ██████████░░░░░ (1 txns)
+  • Entertainment   ₹ 6,527.00  ██████░░░░░░░░░ (6 txns)
+  • Shopping        ₹ 3,646.00  ███░░░░░░░░░░░░ (1 txns)
+  • Travel          ₹   934.00  ░░░░░░░░░░░░░░░ (5 txns)
+
+⚠️ **Budget Threshold Auditing:**
+  • [OVER BUDGET] Food: Spent ₹12,366.00 vs Budget ₹5,000.00 (+₹7,366.00, +147.3%)
+  • [OVER BUDGET] Entertainment: Spent ₹6,527.00 vs Budget ₹3,000.00 (+₹3,527.00, +117.6%)
+
+💳 **Recurring Payments Audit:**
+  • Monthly Rent Payment           | Avg Cost: ₹22,000.00/month
+  • Electricity Bill - BESCOM      | Avg Cost: ₹1,843.45/month
+  • PVR Cinemas                    | Avg Cost: ₹1,648.10/month
+  • Social Pub Bangalore           | Avg Cost: ₹1,465.33/month
+  • Toit Brewery                   | Avg Cost: ₹1,318.57/month
+
+💭 *[Session summary: 2 turns | Topics: 'Do I have any budget warnings or alerts?', 'How much did I spend on Food in May?' | Focus Month: May]*
+
+------------------------------------------------------------
+
+🧑 You: Analyze my spending for June
+
+🤖 Advisor: Processing query...
+
+🎯 [PlannerAgent] Orchestrating workflow for query: 'Analyze my spending for June'
+
+🧠 [SpendingAnalysisAgent] --- Reasoning Log ---
+Thought: Detected target month 'June' (num: 06) in query.
+Thought: I need to analyze spending details for June. I will:
+         1. Calculate monthly summaries to get overall savings rate.
+         2. Categorize transactions to find itemized spending.
+         3. Find the top categories for June.
+         4. Check for budget breaches (overspending).
+         5. Identify recurring subscription costs.
+Action: Call tool 'calculate_monthly_totals'
+Observation: June total income: ₹85,000.00, Expenses: ₹50,650.36, Net: ₹34,349.64 (40.4% savings rate)
+Action: Call tool 'categorize_transactions' for month '06'
+Observation: Categorized 5 spending segments for June.
+Action: Call tool 'find_top_categories' for month '06'
+Observation: Top spend category is Bills at ₹24,760.36.
+Action: Call tool 'detect_overspending' for month '06'
+Observation: Detected 2 budget threshold breaches.
+Action: Call tool 'detect_recurring_payments'
+Observation: Identified 20 active recurring payments/subscriptions.
+Thought: Analysis complete. I have all the database insights needed to format the report.
+🤖 [SpendingAnalysisAgent] Reasoning Finished.
+
+
+🤖 Advisor:
+📊 **SPENDING ANALYSIS REPORT — JUNE 2026**
+=============================================
+💰 **Monthly Cash Flow Summary:**
+  • Income:       ₹85,000.00
+  • Expenses:     ₹50,650.36
+  • Net Savings:  ₹34,349.64 (40.4% savings rate)
+
+🏆 **Category Spend Breakdown:**
+  • Bills           ₹24,760.36  ███████████████ (3 txns)
+  • Investment      ₹10,000.00  ██████████░░░░░ (1 txns)
+  • Entertainment   ₹ 6,401.00  ██████░░░░░░░░░ (7 txns)
+  • Food            ₹ 5,555.00  █████░░░░░░░░░░ (7 txns)
+  • Shopping        ₹ 3,934.00  ███░░░░░░░░░░░░ (1 txns)
+
+⚠️ **Budget Threshold Auditing:**
+  • [OVER BUDGET] Entertainment: Spent ₹6,401.00 vs Budget ₹3,000.00 (+₹3,401.00, +113.4%)
+  • [OVER BUDGET] Food: Spent ₹5,555.00 vs Budget ₹5,000.00 (+₹555.00, +11.1%)
+
+💳 **Recurring Payments Audit:**
+  • Monthly Rent Payment           | Avg Cost: ₹22,000.00/month
+  • Electricity Bill - BESCOM      | Avg Cost: ₹1,843.45/month
+  • PVR Cinemas                    | Avg Cost: ₹1,648.10/month
+  • Social Pub Bangalore           | Avg Cost: ₹1,465.33/month
+  • Toit Brewery                   | Avg Cost: ₹1,318.57/month
+
+💭 *[Session summary: 3 turns | Topics: 'Do I have any budget warnings or alerts?', 'How much did I spend on Food in May?', 'Analyze my spending for June' | Focus Month: June]*
+
+------------------------------------------------------------
+
+🧑 You: Search for Swiggy
+
+🤖 Advisor: Processing query...
+
+🎯 [PlannerAgent] Orchestrating workflow for query: 'Search for Swiggy'
+  [PlannerAgent] 🧠 Context recalled: Continuing focus on June
+  [PlannerAgent] 🔍 Routing to transaction search for 'swiggy'
+
+🤖 Advisor:
+🔍 **Found 15 transactions matching 'Swiggy':**
+
+  • `2026-06-12` | Swiggy Food Delivery           | -₹1,304.00 (Food)
+  • `2026-06-07` | Swiggy Food Delivery           | -₹1,000.00 (Food)
+  • `2026-05-22` | Swiggy Food Delivery           | -₹1,345.00 (Food)
+  • `2026-05-03` | Swiggy Food Delivery           | -₹603.00 (Food)
+  • `2026-04-25` | Swiggy Food Delivery           | -₹299.00 (Food)
+  • `2026-04-23` | Swiggy Food Delivery           | -₹569.00 (Food)
+  • `2026-03-29` | Swiggy Food Delivery           | -₹399.00 (Food)
+  • `2026-03-16` | Swiggy Food Delivery           | -₹584.00 (Food)
+  • `2026-03-14` | Swiggy Food Delivery           | -₹325.00 (Food)
+  • `2026-03-06` | Swiggy Food Delivery           | -₹540.00 (Food)
+
+*...and 5 more transactions.*
+
+💭 *[Session summary: 4 turns | Topics: 'How much did I spend on Food in May?', 'Analyze my spending for June', 'Search for Swiggy' | Focus Month: June]*
+
+------------------------------------------------------------
+
+🧑 You: quit
+
+👋 Thank you for using your Personal Finance Advisor. Goodbye!
