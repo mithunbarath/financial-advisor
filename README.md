@@ -145,4 +145,4 @@ For a detailed walkthrough of how this prototype satisfies the assessment's engi
 
 ---
 
-*Built for Thoughtscrest Software Assessment | Mithun Barath | June 2026*
+* | Mithun Barath | June 2026*
